@@ -1,6 +1,17 @@
 {
   "paintings": [
     {
+      "price": 700,
+      "product_id": 53393765,
+      "slug": "the-gathering-storm-wharfedale",
+      "stripe_link": "",
+      "medium": "Original oil painting · 80 × 40cm",
+      "title": "The Gathering  Storm - Wharfedale",
+      "image": "images/catalog/the-gathering-storm-wharfedale.jpg",
+      "description": "This view was taken at the end of a long day dry-stone walling on the moors above Bolton Priory in Wharfedale, Yorkshire. The clouds loomed over me and I felt miniscule in the landscape.",
+      "category": "Yorkshire Dales & Moors"
+    },
+    {
       "slug": "river-wharfe-at-burley",
       "title": "River Wharfe at Burley",
       "image": "images/sold/river-wharfe-at-burley.jpg"
