@@ -678,6 +678,14 @@
       "medium": "Oil on board; 14x11in",
       "price": 250,
       "description": "Early spring in Wharfedale with Kilnsey Crag and Cam Head looming over the river plain"
+    },
+    {
+      "title": "Yarnbury, Grassington Moor",
+      "image": "images/yarnbury-grassington-moor-24x18in.jpg",
+      "medium": "Oil on board; 24x18in",
+      "price": 600,
+      "category": "Yorkshire Dales and Moors",
+      "description": "Yarnbury was once the headquarters of the lead mining operation on Grassington Moor. The mine manager lived here and directed the complex and vast operations of the mine. One can only imagine the noise, toxic fumes and poisoned watercourses that are now long gone, replaced by peace, vast skies and the call of the curlew."
     }
   ]
 }
