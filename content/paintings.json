@@ -53,6 +53,14 @@
       "category": "Yorkshire Dales & Moors"
     },
     {
+      "title": "River Wharfe at Burley",
+      "image": "images/river-wharfe-at-burley-16x12in.jpg",
+      "medium": "Oil on canvas: 16x12 in",
+      "price": 250,
+      "category": "Yorkshire Dales & Moors",
+      "description": "The River Wharfe at Burley, slows and widens, creating wonderful reflections of the trees that stand on its banks"
+    },
+    {
       "price": 700,
       "product_id": 53402646,
       "slug": "stag-rocks-from-bamburgh-castle",
@@ -666,14 +674,6 @@
       "price": 500,
       "category": "Yorkshire Dales & Moors",
       "description": "The run down barn at Three Mires on the edge of Grimwith Reservoir, makes the perfect spot for a barn owl to raise his family."
-    },
-    {
-      "title": "River Wharfe at Burley",
-      "image": "images/river-wharfe-at-burley-16x12in.jpg",
-      "medium": "Oil on canvas: 16x12 in",
-      "price": 250,
-      "category": "Yorkshire Dales & Moors",
-      "description": "The River Wharfe at Burley, slows and widens, creating wonderful reflections of the trees that stand on its banks"
     }
   ]
 }
